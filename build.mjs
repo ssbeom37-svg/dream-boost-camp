@@ -2,7 +2,7 @@
 // src/index.src.html 의 <!--SECRET--> ~ <!--/SECRET--> 사이를 비밀번호로 암호화해서 index.html 을 만듭니다.
 //
 // 사용법:  node build.mjs            (.password 파일의 6자리 숫자 사용)
-//          node build.mjs 123456     (비밀번호를 직접 지정)
+//          node build.mjs <6자리>    (비밀번호를 직접 지정)
 //
 // 비밀번호를 바꾸면 반드시 다시 빌드해서 index.html 을 새로 올려야 합니다.
 import { readFileSync, writeFileSync } from 'node:fs';
